@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+flask
+requests
+python-dotenv
+langchain-google-genai
